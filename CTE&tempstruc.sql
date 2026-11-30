@@ -1,4 +1,5 @@
 -- Active: 1789500142875@@127.0.0.1@3306@lecture_practice
+
 -- getting started
 DROP TABLE ratings;
 CREATE TABLE ratings (
@@ -48,7 +49,8 @@ INSERT INTO sales_date (sale_id, salesperson, amount) VALUES
 
 
 --BASIc CTE
-SELECT 
-restaurant,
+-- SELECT 
+-- restaurant,
 
-FROM ratingsFROUP BY restaurant
+-- FROM ratingsFROUP BY restaurant
+
