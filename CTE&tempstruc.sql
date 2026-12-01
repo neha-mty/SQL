@@ -54,3 +54,28 @@ INSERT INTO sales_date (sale_id, salesperson, amount) VALUES
 
 -- FROM ratingsFROUP BY restaurant
 
+WITH avg_ratings AS (
+  SELECT restaurant, AVG(stars) AS avg_stars
+  FROM ratings
+  GROUP BY restaurant
+)
+SELECT restaurant, avg_stars
+FROM avg_ratings
+WHERE avg_stars > 4.0
+ORDER BY restaurant ASC;
+
+WITH avg_ratings(restaurant,avg_stars,min_rating) AS (
+SELECT restaurant,
+AVG(stars) AS avg_stars,
+MIN(stars) AS min_rating
+FROM ratings
+GROUP BY restaurant
+)
+SELECT restaurant,
+avg_stars,
+min_rating
+FROM avg_ratings
+WHERE avg_stars > 4.0
+ORDER BY restaurant ASC;
+
+---will continue tommorow
