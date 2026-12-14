@@ -1,11 +1,6 @@
 -- Active: 1789500142875@@127.0.0.1@3306@lecture_practice
---CASE EXPRESSIONS
--- CASE expressions is SQL’s way of writing if / else logic inside a query.
---It is not a statemnent it is an expression 
---coz it returns a value
---it can be used in order ,when etc
+
 SET @temp_age=17
--- hehehhehehehehhehehe ignore
 SELECT 
  CASE
  WHEN @temp_age>=18 THEN 'Adult'
