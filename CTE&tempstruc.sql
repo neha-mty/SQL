@@ -1,6 +1,6 @@
 -- Active: 1789500142875@@127.0.0.1@3306@lecture_practice
 
-
+--kkbk
 DROP TABLE ratings;
 CREATE TABLE ratings (
   rating_id INT PRIMARY KEY,
