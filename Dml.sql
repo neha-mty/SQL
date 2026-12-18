@@ -1,7 +1,8 @@
 
-
+--jnjn
 -- Active: 1789500142875@@127.0.0.1@3306@lecture_practice
 DROP TABLE employees;
+
 CREATE TABLE
 employees(
     emp_id INT PRIMARY KEY,
