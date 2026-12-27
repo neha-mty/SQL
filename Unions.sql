@@ -1,5 +1,5 @@
 -- Active: 1789500142875@@127.0.0.1@3306@lecture_practice
---UNIONS
+--UNIONSss
 -- Table 1: delhi_staf
 DROP TABLE  delhi_staff;
 >>>>>>> 74f7d7d (Updated project functionality)
