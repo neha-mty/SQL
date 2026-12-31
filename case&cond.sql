@@ -1,5 +1,5 @@
 -- Active: 1789500142875@@127.0.0.1@3306@lecture_practice
-
+--hkjhk
 SET @temp_age=17
 SELECT 
  CASE
